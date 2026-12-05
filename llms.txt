@@ -1,0 +1,21 @@
+# S. M. Mahmud Iqbal — Freelance Web Developer, Dhaka, Bangladesh
+
+> S. M. Mahmud Iqbal is a freelance web developer and AI developer based in Savar, Dhaka, Bangladesh. He rebuilds outdated websites for local restaurants, catering businesses and bakeries, builds AI chatbots and tools, and creates nutrition labels for food brands. Contact: smmahmudiqbal@gmail.com. Portfolio: https://smmahmudiqbal.github.io/portfolio/
+
+## Services
+
+- [Website Redesign for Restaurants and Catering](https://smmahmudiqbal.github.io/client-demo-showcase/): modern rebuilds of outdated business websites, with menus, WhatsApp ordering and before/after demos. 21 restaurant remakes and 13 builds live.
+- [AI Chatbot Development](https://www.fiverr.com/mahmud_iqbal): custom AI chatbots for small businesses.
+- [AI Training](https://www.fiverr.com/mahmud_iqbal): practical AI training for teams and individuals.
+- [Nutrition Labelling](https://fda-nutrition-label-generator.vercel.app/): MATRICE, an FDA-style nutrition label generator for food products.
+- [Shelf-Life Modelling](https://shelfsense-lemon.vercel.app/): ShelfSense, a food shelf-life simulator.
+
+## About
+
+- [Portfolio](https://smmahmudiqbal.github.io/portfolio/): projects, skills and contact details for S. M. Mahmud Iqbal, a Nutrition and Food Engineering student at Daffodil International University, Dhaka.
+- [LinkedIn](https://www.linkedin.com/in/rupaisheikh)
+- [GitHub](https://github.com/SMMahmudIqbal)
+
+## Location
+
+- Based in Savar, Dhaka, Bangladesh. Works with small businesses across Dhaka and Bangladesh, remotely and in person.
